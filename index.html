@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colforge | Premium Color Generator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <header>
+            <div class="header-content">
+                <h1>Colforge</h1>
+                <p>The premium color palette generator for professionals.</p>
+            </div>
+        </header>
+
+        <main id="palette-container">
+            <!-- Colors will be injected here via JS -->
+        </main>
+
+        <div class="controls">
+            <button id="generate-btn" class="btn-primary">Generate Palette</button>
+        </div>
+    </div>
+
+    <div id="toast" class="toast hidden">Color copied to clipboard!</div>
+
+    <script src="script.js" defer></script>
+</body>
+
+</html>
